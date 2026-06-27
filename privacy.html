@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Boggy Doggy</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --sky: #6EC6F5;
+  --purple: #C77DFF;
+  --dark: #2C2C2A;
+  --red: #FF6B6B;
+  --orange: #FF9F45;
+  --green: #6BCB77;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(160deg, #4a90d9 0%, #6EC6F5 30%, #B8E4FF 100%);
+  min-height: 100vh;
+  color: var(--dark);
+  padding: 0 0 60px;
+}
+
+/* ── HEADER ── */
+header {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding: 20px 24px 16px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-logo {
+  font-family: 'Fredoka One', cursive;
+  font-size: 28px;
+  color: white;
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.header-sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.85);
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+/* ── CONTAINER ── */
+.container {
+  max-width: 780px;
+  margin: 28px auto 0;
+  padding: 0 16px;
+}
+
+/* ── CARD ── */
+.card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 24px;
+  padding: 32px 28px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.14), inset 0 1px 0 rgba(255,255,255,1);
+  border: 1px solid rgba(255,255,255,0.8);
+  margin-bottom: 16px;
+}
+
+/* ── META BAR ── */
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.meta-pill {
+  background: #f0f4ff;
+  border: 1px solid #dde5ff;
+  border-radius: 50px;
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5a70b5;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ── TYPOGRAPHY ── */
+h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 30px;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px;
+  color: var(--purple);
+  margin: 28px 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+h2:first-of-type { margin-top: 8px; }
+p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #444;
+  margin-bottom: 10px;
+}
+ul {
+  list-style: none;
+  margin: 8px 0 12px 4px;
+}
+ul li {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.7;
+  padding: 3px 0 3px 22px;
+  position: relative;
+}
+ul li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  color: var(--purple);
+  font-size: 11px;
+  top: 6px;
+}
+a {
+  color: var(--purple);
+  font-weight: 700;
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+/* ── HIGHLIGHT BOX ── */
+.highlight {
+  background: linear-gradient(135deg, #f5f0ff, #e8f4ff);
+  border: 1.5px solid #d8c8ff;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  font-size: 14px;
+  color: #4a3a70;
+  line-height: 1.7;
+  font-weight: 600;
+}
+.highlight.green {
+  background: linear-gradient(135deg, #f0fff4, #e8ffe8);
+  border-color: #b8e8c0;
+  color: #2d6e3a;
+}
+.highlight.red {
+  background: linear-gradient(135deg, #fff5f5, #ffe8e8);
+  border-color: #ffcccc;
+  color: #8b2020;
+}
+
+/* ── TABLE ── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 16px;
+  font-size: 14px;
+}
+.data-table th {
+  background: #f5f0ff;
+  color: var(--purple);
+  font-family: 'Fredoka One', cursive;
+  font-size: 14px;
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 2px solid #e0d0ff;
+}
+.data-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+  vertical-align: top;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:nth-child(even) td { background: #fafafa; }
+
+/* ── BACK BUTTON ── */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: var(--purple);
+  border: 2px solid var(--purple);
+  border-radius: 50px;
+  padding: 9px 22px;
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s;
+  margin-bottom: 20px;
+  margin-top: 4px;
+}
+.back-btn:hover { background: #f5f0ff; text-decoration: none; }
+
+/* ── DIVIDER ── */
+hr {
+  border: none;
+  border-top: 1.5px solid #f0f0f0;
+  margin: 20px 0;
+}
+
+/* ── FOOTER ── */
+footer {
+  text-align: center;
+  color: rgba(255,255,255,0.75);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 30px 16px 10px;
+}
+footer a { color: rgba(255,255,255,0.9); }
+
+@media (max-width: 480px) {
+  .card { padding: 24px 18px; }
+  h1 { font-size: 24px; }
+  .data-table { font-size: 13px; }
+  .data-table th, .data-table td { padding: 8px 10px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-logo">🐶 Boggy Doggy</div>
+  <div class="header-sub">Privacy Policy</div>
+</header>
+
+<div class="container">
+
+  <br>
+  <a class="back-btn" href="javascript:history.back()">← Back to Game</a>
+
+  <div class="card">
+
+    <h1>Privacy Policy</h1>
+    <div class="meta-bar">
+      <span class="meta-pill">📅 Effective Date: June 27, 2025</span>
+      <span class="meta-pill">🔄 Last Updated: June 27, 2025</span>
+      <span class="meta-pill">📱 App: Boggy Doggy — Balloon Pop!</span>
+    </div>
+
+    <div class="highlight green">
+      🧒 Boggy Doggy is a casual balloon-popping game designed for children and families. We take your privacy — and your child's privacy — very seriously. This policy explains exactly what data we collect, why, and how we protect it.
+    </div>
+
+    <!-- 1 -->
+    <h2>1. 📋 Who We Are</h2>
+    <p>Boggy Doggy — Balloon Pop! ("the App") is developed and published by <strong>REBRAR</strong>, a web and app development agency based in Jammu &amp; Kashmir, India.</p>
+    <p>If you have any privacy-related questions, contact us at:</p>
+    <p>
+      📧 <strong>Email:</strong> <a href="mailto:privacy@rebrar.com">privacy@rebrar.com</a><br>
+      🌐 <strong>Website:</strong> <a href="https://rebrar.com" target="_blank">rebrar.com</a>
+    </p>
+
+    <!-- 2 -->
+    <h2>2. 👶 Children's Privacy (COPPA &amp; GDPR-K)</h2>
+    <div class="highlight red">
+      ⚠️ This app is designed for general audiences including children under 13. We comply with the Children's Online Privacy Protection Act (COPPA) and applicable children's privacy laws.
+    </div>
+    <ul>
+      <li>We do <strong>not</strong> knowingly collect personal information from children under 13 without verifiable parental consent.</li>
+      <li>We do <strong>not</strong> allow children to create accounts or profiles.</li>
+      <li>We do <strong>not</strong> display behaviorally targeted advertising to children.</li>
+      <li>If you believe we have inadvertently collected personal data from a child, contact us immediately at <a href="mailto:privacy@rebrar.com">privacy@rebrar.com</a> and we will delete it promptly.</li>
+    </ul>
+
+    <!-- 3 -->
+    <h2>3. 📦 What Data We Collect</h2>
+    <p>We collect the minimum data necessary to operate the app. Here is a complete breakdown:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>What / Why</th>
+          <th>Collected By</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Purchase Records</strong></td>
+          <td>Whether you have purchased Premium (to remove ads). Stored locally on device via <code>localStorage</code>. Not sent to our servers.</td>
+          <td>App (local only)</td>
+        </tr>
+        <tr>
+          <td><strong>Ad Data</strong></td>
+          <td>Google AdMob may collect device advertising ID, IP address, and usage data to serve ads. This applies to non-Premium users only.</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td><strong>In-App Purchase Data</strong></td>
+          <td>Google Play Billing handles all transactions. We receive only a purchase token to verify your Premium status. We never see your payment details.</td>
+          <td>Google Play</td>
+        </tr>
+        <tr>
+          <td><strong>Crash / Diagnostic Data</strong></td>
+          <td>If the app crashes, Google Play may collect crash logs automatically via Android Vitals. We use this to fix bugs.</td>
+          <td>Google Play (Android Vitals)</td>
+        </tr>
+        <tr>
+          <td><strong>Game Preferences</strong></td>
+          <td>Sound on/off, music on/off, vibration preferences. Stored locally on device only.</td>
+          <td>App (local only)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight green">
+      ✅ We do <strong>NOT</strong> collect: name, email, phone number, location, photos, contacts, or any personally identifiable information directly.
+    </div>
+
+    <!-- 4 -->
+    <h2>4. 📣 Advertising (Google AdMob)</h2>
+    <p>The free version of Boggy Doggy displays advertisements powered by <strong>Google AdMob</strong>. AdMob may collect and use data as described in <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
+    <ul>
+      <li>AdMob may use your device's advertising ID to show relevant ads.</li>
+      <li>On devices used by children (or where you opt out of personalization), only non-personalized ads are served.</li>
+      <li>We have configured AdMob to flag this app as directed to children where applicable.</li>
+      <li>Purchasing <strong>Boggy Doggy Premium</strong> removes all ads entirely.</li>
+    </ul>
+    <p>To opt out of personalized ads on Android, go to: <strong>Settings → Google → Ads → Opt out of Ads Personalization</strong>.</p>
+
+    <!-- 5 -->
+    <h2>5. 💳 In-App Purchases</h2>
+    <p>Premium subscriptions and one-time purchases are processed entirely by <strong>Google Play Billing</strong>. We never handle or store your credit card or payment information. All billing is governed by Google Play's Terms of Service.</p>
+    <ul>
+      <li>Monthly Plan: ₹99/month (auto-renewing subscription)</li>
+      <li>Lifetime Plan: ₹199 one-time purchase</li>
+      <li>To manage or cancel subscriptions, visit: <strong>Google Play → Subscriptions</strong></li>
+    </ul>
+
+    <!-- 6 -->
+    <h2>6. 🍪 Cookies &amp; Local Storage</h2>
+    <p>The app uses <strong>browser localStorage</strong> (on WebView) to remember:</p>
+    <ul>
+      <li>Whether you have Premium active</li>
+      <li>Your sound and music preferences</li>
+    </ul>
+    <p>This data stays on your device only and is never transmitted to us or any third party.</p>
+
+    <!-- 7 -->
+    <h2>7. 🌍 Third-Party Services</h2>
+    <p>We use the following third-party services, each with their own privacy policy:</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Privacy Policy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google AdMob</td>
+          <td>Serving advertisements to free users</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Google Play Billing</td>
+          <td>Processing in-app purchases</td>
+          <td><a href="https://play.google.com/about/play-terms/" target="_blank">Google Play Terms</a></td>
+        </tr>
+        <tr>
+          <td>Google Fonts</td>
+          <td>Loading app fonts (Fredoka One, Nunito)</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Android Vitals</td>
+          <td>Crash reporting and performance monitoring</td>
+          <td><a href="https://support.google.com/googleplay/android-developer/answer/9302754" target="_blank">Android Vitals Info</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 8 -->
+    <h2>8. 🔒 Data Security</h2>
+    <p>We take reasonable technical measures to protect any data associated with your use of the app:</p>
+    <ul>
+      <li>All purchases are handled by Google Play's secure infrastructure.</li>
+      <li>No personal data is transmitted to our servers from inside the app.</li>
+      <li>Local preferences are stored in standard Android/WebView localStorage — not synced externally.</li>
+    </ul>
+
+    <!-- 9 -->
+    <h2>9. 🧾 Your Rights</h2>
+    <p>Depending on your location, you may have the following rights:</p>
+    <ul>
+      <li><strong>Access:</strong> Request what data we hold about you.</li>
+      <li><strong>Deletion:</strong> Request deletion of your data (clearing app data in Android Settings achieves this for locally stored data).</li>
+      <li><strong>Opt-out of ads:</strong> Opt out of personalized advertising via Android settings or purchase Premium.</li>
+      <li><strong>Parental control:</strong> Parents may contact us to request deletion of any data related to their child.</li>
+    </ul>
+    <p>To exercise any of these rights, email us at <a href="mailto:privacy@rebrar.com">privacy@rebrar.com</a>. We will respond within 30 days.</p>
+
+    <!-- 10 -->
+    <h2>10. 🗑️ Data Deletion</h2>
+    <p>To delete all locally stored app data:</p>
+    <ul>
+      <li>Go to <strong>Android Settings → Apps → Boggy Doggy → Storage → Clear Data</strong></li>
+      <li>Or uninstall the app — all local data is removed automatically.</li>
+    </ul>
+    <p>For data held by Google (AdMob, Play), refer to <a href="https://myaccount.google.com" target="_blank">Google Account settings</a> or Google's data deletion tools.</p>
+
+    <!-- 11 -->
+    <h2>11. 🌐 International Users</h2>
+    <p>Boggy Doggy is available globally. If you are located outside India, please be aware that Google (AdMob, Play) may transfer and process data in the United States or other countries. By using the app, you consent to this transfer as described in Google's Privacy Policy.</p>
+
+    <!-- 12 -->
+    <h2>12. 🔄 Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make changes, we will update the "Last Updated" date at the top of this page. If changes are significant, we will notify you via an in-app notice or Google Play update notes.</p>
+    <p>Continued use of the app after changes constitutes your acceptance of the updated policy.</p>
+
+    <!-- 13 -->
+    <h2>13. 📬 Contact Us</h2>
+    <p>For any privacy questions, concerns, or data requests:</p>
+    <div class="highlight">
+      📧 Email: <a href="mailto:privacy@rebrar.com">privacy@rebrar.com</a><br>
+      🌐 Website: <a href="https://rebrar.com" target="_blank">rebrar.com</a><br>
+      📍 Developer: REBRAR, Jammu &amp; Kashmir, India
+    </div>
+
+    <hr>
+    <p style="font-size:13px;color:#aaa;text-align:center;">
+      This Privacy Policy was written for Boggy Doggy — Balloon Pop! published on Google Play.<br>
+      It complies with Google Play Developer Policy, COPPA, and GDPR requirements.
+    </p>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2025 REBRAR · Boggy Doggy — Balloon Pop! ·
+  <a href="mailto:privacy@rebrar.com">Contact</a>
+</footer>
+
+</body>
+</html>
